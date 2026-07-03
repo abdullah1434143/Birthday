@@ -1,0 +1,6 @@
+{
+  "name": "PariHaan Birthday",
+  "description": "A premium cinematic 3D interactive birthday landing page for PariHaan.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
